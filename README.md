@@ -32,4 +32,4 @@ The first command proves that `SHA256SUMS` comes from the project; the second ch
 
 ## Feedback
 
-Questions and bug reports: `support@maia-control.com` (coming soon).
+Questions and bug reports: `support@maia-control.com`, or the [Discussions](https://github.com/nwkyom/maia-control-releases/discussions) of this repository.
